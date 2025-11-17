@@ -47,11 +47,15 @@ fn update(_app_state: &mut AppState, message: Message) -> Task<Message> {
 
 fn view(_app_state: &'_ AppState) -> Element<'_, Message> {
     let sidebar = center_y(
-        column![droppable(text("Drag me")).on_drop(move |point, rect| Message::Drop(point, rect))]
-            .spacing(40)
-            .padding(10)
-            .width(200)
-            .align_x(Center),
+        column![
+            droppable(text("Drag me"))
+                .on_drop(move |point, rect| Message::Drop(point, rect))
+                .drag_hide(true)
+        ]
+        .spacing(40)
+        .padding(10)
+        .width(200)
+        .align_x(Center),
     )
     .style(container::primary);
 
