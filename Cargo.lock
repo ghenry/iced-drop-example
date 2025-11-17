@@ -1213,30 +1213,15 @@ checksum = "dfa686283ad6dd069f105e5ab091b04c62850d3e4cf5d67debad1933f55023df"
 [[package]]
 name = "iced"
 version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "iced_core 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_debug 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_futures 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_renderer 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_runtime 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_widget 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_winit 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "thiserror 2.0.17",
-]
-
-[[package]]
-name = "iced"
-version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
- "iced_core 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_debug 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_futures 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_renderer 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_runtime 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_widget 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_winit 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_core",
+ "iced_debug",
+ "iced_futures",
+ "iced_renderer",
+ "iced_runtime",
+ "iced_widget",
+ "iced_winit",
  "thiserror 2.0.17",
 ]
 
@@ -1244,30 +1229,13 @@ dependencies = [
 name = "iced-drop-example"
 version = "0.1.0"
 dependencies = [
- "iced 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced",
  "iced_drop",
 ]
 
 [[package]]
 name = "iced_core"
 version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "bitflags 2.10.0",
- "bytes",
- "glam",
- "lilt",
- "log",
- "num-traits",
- "rustc-hash 2.1.1",
- "smol_str",
- "thiserror 2.0.17",
- "web-time",
-]
-
-[[package]]
-name = "iced_core"
-version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
  "bitflags 2.10.0",
@@ -1285,42 +1253,19 @@ dependencies = [
 [[package]]
 name = "iced_debug"
 version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "iced_core 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_futures 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "log",
-]
-
-[[package]]
-name = "iced_debug"
-version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
- "iced_core 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_futures 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_core",
+ "iced_futures",
  "log",
 ]
 
 [[package]]
 name = "iced_drop"
 version = "0.1.0"
-source = "git+https://github.com/pml68/iced_drop.git?branch=iced%2Fpersonal#41c0ec7ee48cae30a3f0c16d832e043a8abb3cd8"
+source = "git+https://github.com/pml68/iced_drop.git?branch=master#65cc8e17fbba4376c6068393be5f559a3f269015"
 dependencies = [
- "iced 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
-]
-
-[[package]]
-name = "iced_futures"
-version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "futures",
- "iced_core 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "log",
- "rustc-hash 2.1.1",
- "wasm-bindgen-futures",
- "wasmtimer",
+ "iced",
 ]
 
 [[package]]
@@ -1329,29 +1274,11 @@ version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
  "futures",
- "iced_core 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_core",
  "log",
  "rustc-hash 2.1.1",
  "wasm-bindgen-futures",
  "wasmtimer",
-]
-
-[[package]]
-name = "iced_graphics"
-version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "bitflags 2.10.0",
- "bytemuck",
- "cosmic-text",
- "half",
- "iced_core 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_futures 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "log",
- "raw-window-handle",
- "rustc-hash 2.1.1",
- "thiserror 2.0.17",
- "unicode-segmentation",
 ]
 
 [[package]]
@@ -1363,8 +1290,8 @@ dependencies = [
  "bytemuck",
  "cosmic-text",
  "half",
- "iced_core 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_futures 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_core",
+ "iced_futures",
  "log",
  "raw-window-handle",
  "rustc-hash 2.1.1",
@@ -1375,31 +1302,10 @@ dependencies = [
 [[package]]
 name = "iced_program"
 version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "iced_graphics 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_runtime 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
-]
-
-[[package]]
-name = "iced_program"
-version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
- "iced_graphics 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_runtime 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
-]
-
-[[package]]
-name = "iced_renderer"
-version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "iced_graphics 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_tiny_skia 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_wgpu 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "log",
- "thiserror 2.0.17",
+ "iced_graphics",
+ "iced_runtime",
 ]
 
 [[package]]
@@ -1407,22 +1313,10 @@ name = "iced_renderer"
 version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
- "iced_graphics 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_tiny_skia 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_wgpu 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_graphics",
+ "iced_tiny_skia",
+ "iced_wgpu",
  "log",
- "thiserror 2.0.17",
-]
-
-[[package]]
-name = "iced_runtime"
-version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "bytes",
- "iced_core 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_futures 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "raw-window-handle",
  "thiserror 2.0.17",
 ]
 
@@ -1432,26 +1326,10 @@ version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
  "bytes",
- "iced_core 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_futures 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_core",
+ "iced_futures",
  "raw-window-handle",
  "thiserror 2.0.17",
-]
-
-[[package]]
-name = "iced_tiny_skia"
-version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "bytemuck",
- "cosmic-text",
- "iced_debug 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_graphics 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "kurbo",
- "log",
- "rustc-hash 2.1.1",
- "softbuffer",
- "tiny-skia",
 ]
 
 [[package]]
@@ -1461,32 +1339,13 @@ source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c0
 dependencies = [
  "bytemuck",
  "cosmic-text",
- "iced_debug 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_graphics 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_debug",
+ "iced_graphics",
  "kurbo",
  "log",
  "rustc-hash 2.1.1",
  "softbuffer",
  "tiny-skia",
-]
-
-[[package]]
-name = "iced_wgpu"
-version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "bitflags 2.10.0",
- "bytemuck",
- "cryoglyph",
- "futures",
- "glam",
- "guillotiere",
- "iced_debug 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_graphics 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "log",
- "rustc-hash 2.1.1",
- "thiserror 2.0.17",
- "wgpu",
 ]
 
 [[package]]
@@ -1500,8 +1359,8 @@ dependencies = [
  "futures",
  "glam",
  "guillotiere",
- "iced_debug 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_graphics 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_debug",
+ "iced_graphics",
  "log",
  "rustc-hash 2.1.1",
  "thiserror 2.0.17",
@@ -1511,22 +1370,9 @@ dependencies = [
 [[package]]
 name = "iced_widget"
 version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "iced_renderer 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "log",
- "num-traits",
- "rustc-hash 2.1.1",
- "thiserror 2.0.17",
- "unicode-segmentation",
-]
-
-[[package]]
-name = "iced_widget"
-version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
- "iced_renderer 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_renderer",
  "log",
  "num-traits",
  "rustc-hash 2.1.1",
@@ -1537,28 +1383,10 @@ dependencies = [
 [[package]]
 name = "iced_winit"
 version = "0.14.0-dev"
-source = "git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw#49a5714c1a1bf770645d5922d8f83c098f73241c"
-dependencies = [
- "iced_debug 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "iced_program 0.14.0-dev (git+https://github.com/pml68/iced?branch=feat%2Frehighlight-on-redraw)",
- "log",
- "mundy",
- "rustc-hash 2.1.1",
- "thiserror 2.0.17",
- "tracing",
- "wasm-bindgen-futures",
- "web-sys",
- "window_clipboard",
- "winit",
-]
-
-[[package]]
-name = "iced_winit"
-version = "0.14.0-dev"
 source = "git+https://github.com/iced-rs/iced.git?branch=master#645643bfd63ed4c01aa281f97992e3c276e71498"
 dependencies = [
- "iced_debug 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
- "iced_program 0.14.0-dev (git+https://github.com/iced-rs/iced.git?branch=master)",
+ "iced_debug",
+ "iced_program",
  "log",
  "mundy",
  "rustc-hash 2.1.1",

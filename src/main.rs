@@ -1,4 +1,4 @@
-use iced::widget::{center_y, column, container, Id, row, text};
+use iced::widget::{Id, center_y, column, container, row, text};
 use iced::{Center, Element, Fill, Point, Rectangle, Task};
 use iced_drop::droppable;
 
@@ -47,15 +47,11 @@ fn update(_app_state: &mut AppState, message: Message) -> Task<Message> {
 
 fn view(_app_state: &'_ AppState) -> Element<'_, Message> {
     let sidebar = center_y(
-        column![
-            droppable(text("Move me").into())
-                .on_drop(move |point, rect| Message::Drop(point, rect))
-                .into()
-        ]
-        .spacing(40)
-        .padding(10)
-        .width(200)
-        .align_x(Center),
+        column![droppable(text("Move me")).on_drop(move |point, rect| Message::Drop(point, rect))]
+            .spacing(40)
+            .padding(10)
+            .width(200)
+            .align_x(Center),
     )
     .style(container::rounded_box);
 
