@@ -5,4 +5,4 @@ edition = "2024"
 
 [dependencies]
 iced = { git = "https://github.com/iced-rs/iced.git", features = ["advanced"], branch = "master" }
-iced_drop = { git = "https://github.com/pml68/iced_drop.git", branch = "master" }
+iced_drop = { git = "https://github.com/ghenry/iced_drop.git", branch = "master" }

@@ -1263,7 +1263,7 @@ dependencies = [
 [[package]]
 name = "iced_drop"
 version = "0.1.0"
-source = "git+https://github.com/pml68/iced_drop.git?branch=master#65cc8e17fbba4376c6068393be5f559a3f269015"
+source = "git+https://github.com/ghenry/iced_drop.git?branch=master#65cc8e17fbba4376c6068393be5f559a3f269015"
 dependencies = [
  "iced",
 ]

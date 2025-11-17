@@ -37,8 +37,8 @@ fn update(_app_state: &mut AppState, message: Message) -> Task<Message> {
             );
         }
         Message::HandleZonesFound(zones) => {
-            if let Some((zone, _)) = zones.first() {
-                println!("Dropped on zone: {:?}", zone);
+            if let Some((zone, point)) = zones.first() {
+                println!("Dropped on zone: {:?} at point: {:?}", zone, point);
             }
         }
     }
@@ -53,12 +53,17 @@ fn view(_app_state: &'_ AppState) -> Element<'_, Message> {
             .width(200)
             .align_x(Center),
     )
-    .style(container::rounded_box);
+    .style(container::primary);
 
     let content = column![row![
         container(text("Drop Zone"))
             .center(Fill)
             .id(Id::new("drop_zone"))
+            .style(container::secondary),
+        container(text("Another Drop Zone"))
+            .center(Fill)
+            .id(Id::new("another_drop_zone"))
+            .style(container::bordered_box)
     ]]
     .spacing(40)
     .align_x(Center)
